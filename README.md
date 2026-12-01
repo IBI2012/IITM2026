@@ -19,7 +19,11 @@ The environment is managed with [pixi](https://pixi.sh) and works on Windows, Li
 
    ```bash
    git clone https://github.com/IBI2012/IITM2026.git
+   ```
+   ```bash
    cd IITM2026
+   ```
+   ```bash
    pixi install
    ```
 
