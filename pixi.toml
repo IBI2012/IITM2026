@@ -19,3 +19,14 @@ pooch = "*"
 jupyterlab = ">=4"
 ipykernel = "*"
 ipywidgets = "*"
+# reading microscope files
+bioio = ">=3"
+bioio-tifffile = "*"
+bioio-ome-tiff = "*"
+aiohttp = "*"   # needed by bioio, not pulled in automatically
+# viewing images (Sunday session)
+napari = ">=0.6"
+pyqt = "*"
+
+[pypi-dependencies]
+bioio-czi = "*"   # Zeiss .czi files (not on conda-forge)
