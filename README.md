@@ -45,7 +45,7 @@ The environment is managed with [pixi](https://pixi.sh) and works on Windows, Li
 
 ## Data
 
-The example images are on Zenodo: **[link to be added](https://zenodo.org/records/XXXXXXX)** <!-- TODO: replace XXXXXXX with the Zenodo record number -->
+The example images are on Zenodo: **[Link](https://zenodo.org/records/24527947)**
 
 Download them and put them in the `data` folder of this repository, so that you have `IITM2026/data/nuclei/`, `IITM2026/data/hela-cells.tif` and so on. The notebooks look for the images there.
 
