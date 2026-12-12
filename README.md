@@ -42,11 +42,12 @@ The environment is managed with [pixi](https://pixi.sh) and works on Windows, Li
 | [01_python_basics](notebooks/01_python_basics.ipynb) | Variables, strings, lists, dictionaries, loops, functions, modules, errors, NumPy arrays |
 | [02_image_analysis_basics](notebooks/02_image_analysis_basics.ipynb) | Loading and displaying images, data types, contrast, filtering, thresholding, morphology, labelling, measurement, saving results |
 | [03_opening_files_and_batch](notebooks/03_opening_files_and_batch.ipynb) | Opening microscope files with bioio, pixel size, the workflow step by step, running on a folder, multichannel (HeLa), Z-stack max projection |
+| [04_napari](notebooks/04_napari.ipynb) | Viewing the workflow as layers in napari, measurements on hover, fixing labels by hand, multichannel and 3D images, tracks from TrackMate, plugins |
 
 ## Data
 
 The example images are on Zenodo: **[Link](https://zenodo.org/records/24527947)**
 
-Download them and put them in the `data` folder of this repository, so that you have `IITM2026/data/nuclei/`, `IITM2026/data/hela-cells.tif` and so on. The notebooks look for the images there.
+Download them and put them in the `data` folder of this repository. Unzip `nuclei.zip` inside `data`, so that you have `IITM2026/data/nuclei/`, `IITM2026/data/hela-cells.tif` and so on. The notebooks look for the images there.
 
 Sources and licences for each image are listed on the Zenodo page.

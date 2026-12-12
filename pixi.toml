@@ -26,7 +26,7 @@ bioio-ome-tiff = "*"
 aiohttp = "*"   # needed by bioio, not pulled in automatically
 # viewing images (Sunday session)
 napari = ">=0.6"
-pyqt = "*"
+pyside6 = ">=6.7"   # Qt 6 for napari (napari 0.10 refuses Qt 5, so do not add pyqt)
 
 [pypi-dependencies]
 bioio-czi = "*"   # Zeiss .czi files (not on conda-forge)
