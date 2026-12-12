@@ -11,3 +11,7 @@ notebooks/output/
 __pycache__/
 .DS_Store
 data/*
+
+# Results the notebooks save next to themselves
+notebooks/*.csv
+notebooks/*.png
