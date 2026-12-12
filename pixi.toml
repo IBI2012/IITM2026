@@ -19,6 +19,7 @@ pooch = "*"
 jupyterlab = ">=4"
 ipykernel = "*"
 ipywidgets = "*"
+notebook = ">=7"
 # reading microscope files
 bioio = ">=3"
 bioio-tifffile = "*"
