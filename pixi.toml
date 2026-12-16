@@ -31,3 +31,20 @@ pyside6 = ">=6.7"   # Qt 6 for napari (napari 0.10 refuses Qt 5, so do not add p
 
 [pypi-dependencies]
 bioio-czi = "*"   # Zeiss .czi files (not on conda-forge)
+
+# ---------------------------------------------------------------
+# Friday: CellTracksColab (https://github.com/CellMigrationLab/CellTracksColab)
+# A separate environment with the versions CellTracksColab is tested with,
+# so it does not change the main environment above.
+# Run with:  pixi run -e tracks jupyter lab
+# ---------------------------------------------------------------
+[feature.tracks.dependencies]
+python = "3.12.*"   # only Python from conda; everything else from PyPI so CellTracksColab's pins resolve
+
+[feature.tracks.pypi-dependencies]
+jupyterlab = ">=4"
+# celltracks brings its pinned versions (numpy, pandas, seaborn, scikit-learn, PyYAML, ...)
+celltracks = { git = "https://github.com/CellMigrationLab/CellTracksColab", rev = "c466d62f5f149112d716ff368b7a99857e815011" }
+
+[environments]
+tracks = { features = ["tracks"], no-default-feature = true }
