@@ -24,8 +24,9 @@ The environment is managed with [pixi](https://pixi.sh) and works on Windows, Li
    cd IITM2026
    ```
    ```bash
-   pixi install
+   pixi install --all
    ```
+   `--all` also installs the separate `tracks` environment used for the tracking notebook on Friday.
 
 5. Start JupyterLab:
 
@@ -35,6 +36,12 @@ The environment is managed with [pixi](https://pixi.sh) and works on Windows, Li
    This will launch jupyter lab in your browser.
    Once you are in jupyter lab, open the notebooks in the `notebooks` folder
 
+   For the tracking notebook (Friday), start it with this instead:
+
+   ```bash
+   pixi run -e tracks jupyter lab
+   ```
+
 ## Notebooks
 
 | Notebook | Topics |
@@ -42,7 +49,8 @@ The environment is managed with [pixi](https://pixi.sh) and works on Windows, Li
 | [01_python_basics](notebooks/01_python_basics.ipynb) | Variables, strings, lists, dictionaries, loops, functions, modules, errors, NumPy arrays |
 | [02_image_analysis_basics](notebooks/02_image_analysis_basics.ipynb) | Loading and displaying images, data types, contrast, filtering, thresholding, morphology, labelling, measurement, saving results |
 | [03_batch_processing_optional](notebooks/03_batch_processing_optional.ipynb) (optional) | Running the workflow on a folder of images, one results table and a summary, comparing threshold methods, Z-stack max projection |
-| [04_napari](notebooks/04_napari.ipynb) | Viewing the workflow as layers in napari, measurements on hover, fixing labels by hand, multichannel and 3D images, tracks from TrackMate, plugins |
+| [04_tracking_celltrackscolab](notebooks/04_tracking_celltrackscolab.ipynb) | Friday: looking at tracks from TrackMate and comparing two groups, with CellTracksColab. Start it with `pixi run -e tracks jupyter lab` |
+| [05_napari](notebooks/05_napari.ipynb) | Viewing the workflow as layers in napari, measurements on hover, fixing labels by hand, multichannel and 3D images, tracks from TrackMate, plugins |
 
 ## Data
 
@@ -51,3 +59,36 @@ The example images are on Zenodo: **[Link](https://zenodo.org/records/24527947)*
 Download them and put them in the `data` folder of this repository. Unzip `nuclei.zip` inside `data`, so that you have `IITM2026/data/nuclei/`, `IITM2026/data/hela-cells.tif` and so on. The notebooks look for the images there.
 
 Sources and licences for each image are listed on the Zenodo page.
+
+### Before Friday (tracking)
+
+Please do this before the session, as the installation is slow when everyone starts at once.
+
+1. Update the repository and install both environments. In the `IITM2026` folder:
+
+   ```bash
+   git pull
+   ```
+   ```bash
+   pixi install --all
+   ```
+
+2. Check that these two files are in the `data` folder (they come with `git pull`):
+   - `tcells_movie_crop.tif`: the movie we track in Fiji
+   - `2_CellTracksColab_input.zip`: the tracks for notebook 04. Leave it zipped
+
+3. Open [Fiji](https://fiji.sc) and check that *Plugins > Tracking > TrackMate* is there.
+
+### Tracking links and credits
+
+Notebook 04 is a small summary for the workshop. The full version and tutorials are here:
+
+- [CellTracksColab](https://github.com/CellMigrationLab/CellTracksColab): [full notebook](https://github.com/CellMigrationLab/CellTracksColab/blob/main/notebooks/CellTracksColab_TrackMate/CellTracksColab_TrackMate.ipynb), [open it in Google Colab](https://colab.research.google.com/github/CellMigrationLab/CellTracksColab/blob/main/notebooks/CellTracksColab_TrackMate/CellTracksColab_TrackMate.ipynb), [guide](https://github.com/CellMigrationLab/CellTracksColab/wiki/The-TrackMate-notebook)
+- [I2K 2024 workshop](https://github.com/CellMigrationLab/I2K_2024) with the same data, and a video
+- [TrackMate tutorials](https://imagej.net/plugins/trackmate/)
+
+Please cite these if you use them:
+
+- CellTracksColab: Gómez-de-Mariscal et al., *PLoS Biology* 2024, [doi:10.1371/journal.pbio.3002740](https://doi.org/10.1371/journal.pbio.3002740). Notebook 04 uses cells from their TrackMate notebook v1.1.10 (MIT License, Copyright (c) 2023 Guillaume Jacquemet).
+- TrackMate: Ershov et al., *Nature Methods* 2022, [doi:10.1038/s41592-022-01507-1](https://doi.org/10.1038/s41592-022-01507-1).
+- T-cell movie and tracks: Pylvänäinen, *I2K 2024 - Object Tracking and Track Analysis using TrackMate and CellTracksColab*, [doi:10.5281/zenodo.14645477](https://doi.org/10.5281/zenodo.14645477), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We cropped the movie to 512 x 512 pixels from `image_for_tracking_settings.tif`. The tracks are unchanged.
