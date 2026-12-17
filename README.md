@@ -28,7 +28,14 @@ The environment is managed with [pixi](https://pixi.sh) and works on Windows, Li
    ```
    `--all` also installs the separate `tracks` environment used for the tracking notebook on Friday.
 
-5. Start JupyterLab:
+5. Before each session, get the latest version. In the `IITM2026` folder:
+
+   ```bash
+   git pull
+   ```
+   If git says that your local changes would be overwritten, save a copy of your notebook under another name and ask us for help.
+
+6. Start JupyterLab:
 
    ```bash
    pixi run jupyter lab
