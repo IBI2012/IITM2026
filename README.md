@@ -61,7 +61,7 @@ The environment is managed with [pixi](https://pixi.sh) and works on Windows, Li
 
 ## Data
 
-The example images are on Zenodo: **[Link](https://zenodo.org/records/24527947)**
+The example images are on Zenodo: **[Link](https://zenodo.org/records/25324183)**
 
 Download them and put them in the `data` folder of this repository. Unzip `nuclei.zip` inside `data`, so that you have `IITM2026/data/nuclei/`, `IITM2026/data/hela-cells.tif` and so on. The notebooks look for the images there.
 
@@ -98,7 +98,7 @@ Please cite these if you use them:
 
 - CellTracksColab: Gómez-de-Mariscal et al., *PLoS Biology* 2024, [doi:10.1371/journal.pbio.3002740](https://doi.org/10.1371/journal.pbio.3002740). Notebook 04 uses cells from their TrackMate notebook v1.1.10 (MIT License, Copyright (c) 2023 Guillaume Jacquemet).
 - TrackMate: Ershov et al., *Nature Methods* 2022, [doi:10.1038/s41592-022-01507-1](https://doi.org/10.1038/s41592-022-01507-1).
-- T-cell movie and tracks: Pylvänäinen, *I2K 2024 - Object Tracking and Track Analysis using TrackMate and CellTracksColab*, [doi:10.5281/zenodo.14645477](https://doi.org/10.5281/zenodo.14645477), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We cropped the movie to 512 x 512 pixels from `image_for_tracking_settings.tif`. The tracks are unchanged.
+- T-cell movie and tracks: Pylvänäinen, *I2K 2024 - Object Tracking and Track Analysis using TrackMate and CellTracksColab*, [doi:10.5281/zenodo.14645477](https://doi.org/10.5281/zenodo.14645477), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We cropped the movie to 512 x 512 pixels from `image_for_tracking_settings.tif`. For the napari notebook we also cut the tracks of that movie to the same area (`tcells_tracks_crop.csv`). The tracks in the zip file are unchanged.
 
 ## Where to go next
 

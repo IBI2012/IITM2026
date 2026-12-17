@@ -19,3 +19,4 @@ notebooks/*.png
 # Small tracking data for Friday, kept in the repository (CC BY 4.0, see README)
 !data/2_CellTracksColab_input.zip
 !data/tcells_movie_crop.tif
+!data/tcells_tracks_crop.csv
