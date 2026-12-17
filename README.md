@@ -99,3 +99,18 @@ Please cite these if you use them:
 - CellTracksColab: Gómez-de-Mariscal et al., *PLoS Biology* 2024, [doi:10.1371/journal.pbio.3002740](https://doi.org/10.1371/journal.pbio.3002740). Notebook 04 uses cells from their TrackMate notebook v1.1.10 (MIT License, Copyright (c) 2023 Guillaume Jacquemet).
 - TrackMate: Ershov et al., *Nature Methods* 2022, [doi:10.1038/s41592-022-01507-1](https://doi.org/10.1038/s41592-022-01507-1).
 - T-cell movie and tracks: Pylvänäinen, *I2K 2024 - Object Tracking and Track Analysis using TrackMate and CellTracksColab*, [doi:10.5281/zenodo.14645477](https://doi.org/10.5281/zenodo.14645477), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We cropped the movie to 512 x 512 pixels from `image_for_tracking_settings.tif`. The tracks are unchanged.
+
+## Where to go next
+
+Start with one of these:
+
+- New to Python: [Plotting and Programming in Python](https://swcarpentry.github.io/python-novice-gapminder/) (Software Carpentry)
+- Image analysis in Python: [Bio-image Analysis Notebooks](https://haesleinhuepf.github.io/BioImageAnalysisNotebooks/intro.html) by Robert Haase, written for biologists. It starts with Python basics and goes on to segmentation, napari and tracking
+- The ideas behind image analysis: [Introduction to Bioimage Analysis](https://bioimagebook.github.io/) by Pete Bankhead
+
+More lessons:
+
+- [Image Processing with Python](https://datacarpentry.github.io/image-processing/) (Data Carpentry)
+- [Image Analysis for Microscopy](https://carpentries-incubator.github.io/napari-microscopy/), with napari (Carpentries Incubator)
+
+For questions about Fiji, TrackMate or napari, ask on the [image.sc forum](https://forum.image.sc/).
