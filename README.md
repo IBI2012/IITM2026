@@ -4,6 +4,8 @@ Python basics for image analysis.
 
 ## Setup
 
+### OPTION 1: PIXI
+
 The environment is managed with [pixi](https://pixi.sh) and works on Windows, Linux, and macOS (Intel and Apple Silicon).
 
 1. You will need to install [git](https://git-scm.com/install/). Choose the right one for your operating system.
@@ -49,12 +51,64 @@ The environment is managed with [pixi](https://pixi.sh) and works on Windows, Li
    pixi run -e tracks jupyter lab
    ```
 
+### OPTION 2: CONDA (IF PIXI DOES NOT WORK)
+
+Use this only if pixi gives you trouble. You still need git and the `IITM2026` folder (steps 1, 2 and the `git clone` line of step 4 above).
+
+1. Install conda. If you do not have it yet, install [Miniforge](https://conda-forge.org/download/). If you already have Anaconda or Miniconda, you can use that.
+
+2. Open a terminal:
+   - **Windows:** press the Start button, type `Miniforge Prompt` (or `Anaconda Prompt` if you have Anaconda) and open it.
+   - **macOS / Linux:** open the Terminal app.
+
+   If you already had Anaconda or Miniconda, update conda first, or the install can take very long:
+
+   ```bash
+   conda update -n base conda
+   ```
+
+3. Go into the `IITM2026` folder. If you cloned it in your home folder, type:
+
+   ```bash
+   cd IITM2026
+   ```
+   If it is somewhere else, give the full path, for example `cd C:\Users\yourname\Documents\IITM2026` on Windows or `cd ~/Documents/IITM2026` on macOS. Then type `dir` (Windows) or `ls` (macOS / Linux) and press Enter: you should see `environment.yml` in the list.
+
+4. Still in the `IITM2026` folder, create the two environments. Each one takes several minutes to install:
+
+   ```bash
+   conda env create -f environment.yml
+   ```
+
+   If you want to run the tracking notebook, install the following environment.
+
+   ```bash
+   conda env create -f environment-tracks.yml
+   ```
+
+5. Start JupyterLab. Every time: open the terminal (step 2), go into the `IITM2026` folder (step 3), then type:
+
+   ```bash
+   cd IITM2026
+   ```
+
+   ```bash
+   conda activate iitm2026
+   ```
+   ```bash
+   jupyter lab
+   ```
+   For the tracking notebook (Friday), type `conda activate iitm2026-tracks` instead of `conda activate iitm2026`.
+
+When using conda, if notebooks say `pixi run jupyter lab`, use  step 5 from conda above instead.
+
 ## Notebooks
 
 | Notebook | Topics |
 |---|---|
 | [01_python_basics](notebooks/01_python_basics.ipynb) | Variables, strings, lists, dictionaries, loops, functions, modules, errors, NumPy arrays |
 | [02_image_analysis_basics](notebooks/02_image_analysis_basics.ipynb) | Loading and displaying images, data types, contrast, filtering, thresholding, morphology, labelling, measurement, saving results |
+| [02_image_analysis_workshop_18_Dec_2026](notebooks/02_image_analysis_workshop_18_Dec_2026.ipynb) | The notebook we used on the day (18 Dec 2026) to walk through the concepts of notebook 02 together, with comments and outputs: opening an image with bioio, pixel size, histogram, cropping, Gaussian and median filters, Otsu thresholding |
 | [03_batch_processing_optional](notebooks/03_batch_processing_optional.ipynb) (optional) | Running the workflow on a folder of images, one results table and a summary, comparing threshold methods, Z-stack max projection |
 | [04_tracking_celltrackscolab](notebooks/04_tracking_celltrackscolab.ipynb) | Friday: looking at tracks from TrackMate and comparing two groups, with CellTracksColab. Start it with `pixi run -e tracks jupyter lab` |
 | [05_napari](notebooks/05_napari.ipynb) | Viewing the workflow as layers in napari, measurements on hover, fixing labels by hand, multichannel and 3D images, tracks from TrackMate, plugins |
