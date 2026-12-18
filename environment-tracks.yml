@@ -1,0 +1,13 @@
+# Backup to pixi: the Friday tracking environment (notebook 04), for conda.
+# conda env create -f environment-tracks.yml
+# conda activate iitm2026-tracks
+name: iitm2026-tracks
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - git
+  - pip
+  - pip:
+      - jupyterlab>=4
+      - celltracks @ git+https://github.com/CellMigrationLab/CellTracksColab@c466d62f5f149112d716ff368b7a99857e815011

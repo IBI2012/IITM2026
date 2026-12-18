@@ -1,0 +1,29 @@
+# Backup to pixi: the same packages as pixi.toml, for conda / Anaconda / Miniforge.
+# conda env create -f environment.yml
+# conda activate iitm2026
+name: iitm2026
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=2.0
+  - scipy
+  - matplotlib
+  - scikit-image>=0.24
+  - pandas
+  - imageio
+  - tifffile
+  - pooch
+  - jupyterlab>=4
+  - ipykernel
+  - ipywidgets
+  - notebook>=7
+  - bioio>=3
+  - bioio-tifffile
+  - bioio-ome-tiff
+  - aiohttp
+  - napari>=0.6
+  - pyside6>=6.7
+  - pip
+  - pip:
+      - bioio-czi
