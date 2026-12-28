@@ -1,0 +1,10 @@
+run("Duplicate...", " ");
+setOption("ScaleConversions", true);
+run("8-bit");
+run("Smooth");
+setAutoThreshold("Otsu dark");
+setOption("BlackBackground", true);
+run("Convert to Mask");
+run("Fill Holes");
+run("Watershed");
+run("Analyze Particles...", "size=60-Infinity display exclude include summarize");
